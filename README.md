@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Software Developer | Data Analyst @ CHED ROIV | AI/ML Enthusiast</strong>
+  <strong>Software Developer @ CHED ROIV | AI/ML Enthusiast</strong>
   <br/>
   Building software and intelligent systems that solve real-world problems.
 </p>
