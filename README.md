@@ -22,7 +22,7 @@
 
 I'm a **Cum Laude Computer Science graduate from National University–Lipa**, currently working as a **Project Technical Staff I (Data Analyst) at CHED Regional Office IV-A**.
 
-My current work primarily revolves around **data processing, analysis, and reporting for the Local Graduate Studies Scholarships (LGSS)**, where I apply my background in data science to help transform information into meaningful insights.
+My current work primarily revolves around **data processing, analysis, and reporting for the Local Graduate Scholarships Units (LGSU)**, where I apply my background in data science to help transform information into meaningful insights.
 
 Beyond my professional responsibilities, I'm passionate about **software development, artificial intelligence, and machine learning**. I enjoy building applications, experimenting with new technologies, and developing intelligent systems that address practical, real-world problems. From full-stack applications to deep learning models and NLP-based solutions, I enjoy exploring how technology can make things better.
 
