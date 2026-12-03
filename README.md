@@ -26,7 +26,7 @@ My current work primarily revolves around **data processing, analysis, and repor
 
 Beyond my professional responsibilities, I'm passionate about **software development, artificial intelligence, and machine learning**. I enjoy building applications, experimenting with new technologies, and developing intelligent systems that address practical, real-world problems. From full-stack applications to deep learning models and NLP-based solutions, I enjoy exploring how technology can make things better.
 
-I'm a firm believer in continuous learning, building things one step at a time, and occasionally spending six hours fixing a bug that turned out to be a missing semicolon. Still learning, still building, and definitely still debugging.
+I'm a firm believer in continuous learning, building things one step at a time, and occasionally questioning my entire career choice over a bug that turns out to be a missing semicolon. Still learning, still building, and still pretending I know what I'm doing while debugging.
 
 ---
 
